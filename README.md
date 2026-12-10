@@ -15,7 +15,7 @@
 
 ## 👨‍💻 About me
 
-I'm **Mahendra Singh Choudhary**, a software developer who specializes in mobile app development. I build utilities and practical Android apps: tools that solve an everyday problem, keep your data on your device, and work with or without internet.
+I'm **Mahendra Singh Choudhary**, a software developer who specializes in mobile app development. I build utilities and practical Android apps: tools that solve an everyday problem, privacy centered, and work with or without internet.
 
 - 📱 Building and publishing Android apps with **Flutter**
 - 🔒 Privacy first: local storage, no unnecessary accounts, no tracking
