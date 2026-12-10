@@ -56,6 +56,6 @@ Have an app idea or a project in mind? I'd love to hear from you.
 
 <div align="center">
 
-Made with ❤️ in India 🇮🇳
+Mahendra S Choudhary
 
 </div>
