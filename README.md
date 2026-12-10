@@ -5,7 +5,7 @@
 ### Android & Flutter Developer building private, offline-first apps
 
 [![Portfolio](https://img.shields.io/badge/Portfolio-mschahar.github.io-3b4bdb?style=for-the-badge&logo=githubpages&logoColor=white)](https://mschahar.github.io/)
-[![Google Play](https://img.shields.io/badge/Google%20Play-My%20apps-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/dev?id=Mahendra+S+Choudhary)
+[![Google Play](https://img.shields.io/badge/Google%20Play-My%20apps-3DDC84?style=for-the-badge&logo=googleplay&logoColor=white)](https://play.google.com/store/apps/developer?id=Mahendra+S+Choudhary)
 [![LinkedIn](https://img.shields.io/badge/LinkedIn-mschahar-0A66C2?style=for-the-badge&logo=linkedin&logoColor=white)](https://linkedin.com/in/mschahar)
 [![Email](https://img.shields.io/badge/Email-Contact%20me-EA4335?style=for-the-badge&logo=gmail&logoColor=white)](mailto:duesync@outlook.com)
 
